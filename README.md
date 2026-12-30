@@ -34,7 +34,7 @@ The dataset contains historical Walmart weekly sales information, including:
 - Scikit-learn
 
 ## Project Files
-- `WalmartCapstoneProject.ipynb` – Python analysis and forecasting notebook.
+- `Walmart-Capstone-Project.ipynb` – Python analysis and forecasting notebook.
 - `Walmart DataSet.csv` – Walmart sales dataset.
 - Forecast CSV files – Generated sales predictions and analysis results.
 
